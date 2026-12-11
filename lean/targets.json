@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-075941-AD7C-AdamsonSConjectureOnTheConsecutiveRatioLimitForA130095",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $F_0=0,F_1=1,F_{j+2}=F_{j+1}+F_j$, $\\varphi=(1+\\sqrt5)/2$, and for $n\\ge1$ let $a(n)=\\sum_{d\\mid n}F_{2d-1}$ (positive divisors). Then for every $n\\ge1$: $0\\le a(n)-F_{2n-1}\\le F_{2\\lfloor n/2\\rfloor}\\le F_n$ and $0\\le a(n)/F_{2n-1}-1\\le 1/F_n$. Consequently $a(n)\\sim\\varphi^{2n-1}/\\sqrt5$ and $a(n)/a(n-1)\\to\\varphi^2$; the ratio is defined for every $n\\ge2$, i.e. for every $\\epsilon>0$ there is $N\\ge2$ with $|a(n)/a(n-1)-\\varphi^2|<\\epsilon$ for all $n\\ge N$.",
+          "title": "Adamson's conjecture on the consecutive-ratio limit for A130095",
+          "value": "OEIS A130095 is the divisor transform of the odd-indexed Fibonacci numbers. Adamson conjectured in 2007 that the successive ratios tend to the square of the golden ratio, the limit for the base sequence of odd-indexed Fibonacci numbers itself; the question is whether summing over proper divisors disturbs this limit.\n\nThe proof uses the telescoping identity that the sum of the odd-indexed Fibonacci numbers up to a given position equals the Fibonacci number at twice that position, and that no proper divisor of the index exceeds half the index, so the proper-divisor remainder is at most the Fibonacci number at twice the integer part of half the index, which is at most the Fibonacci number at the index. This is exponentially smaller than the Fibonacci number whose index is one less than twice the index, which equals the sum of the squares of the Fibonacci numbers at the index and at the index minus one. Binet's formula then gives the asymptotic and the ratio limit."
+        },
+        "zh": {
+          "statement": "设 $F_0=0,F_1=1,F_{j+2}=F_{j+1}+F_j$，$\\varphi=(1+\\sqrt5)/2$，对 $n\\ge1$ 令 $a(n)=\\sum_{d\\mid n}F_{2d-1}$（对正因子求和）。则对每个 $n\\ge1$：$0\\le a(n)-F_{2n-1}\\le F_{2\\lfloor n/2\\rfloor}\\le F_n$ 且 $0\\le a(n)/F_{2n-1}-1\\le 1/F_n$。因此 $a(n)\\sim\\varphi^{2n-1}/\\sqrt5$，且 $a(n)/a(n-1)\\to\\varphi^2$；该比值对每个 $n\\ge2$ 有定义，即对任意 $\\epsilon>0$，存在 $N\\ge2$，使得对所有 $n\\ge N$ 有 $|a(n)/a(n-1)-\\varphi^2|<\\epsilon$。",
+          "title": "Adamson 猜想：A130095 相邻项之比的极限",
+          "value": "OEIS A130095 是奇数下标 Fibonacci 数的因子变换。Adamson 于 2007 年猜想相邻项之比趋于黄金分割比的平方，即奇数下标 Fibonacci 数这一基础序列本身的极限；问题在于对真因子求和是否会改变该极限。\n\n证明利用望远镜求和恒等式（奇数下标 Fibonacci 数到某一位置为止之和等于该位置两倍处的 Fibonacci 数）以及下标的真因子不超过下标的一半，得到真因子余项至多为下标一半的整数部分的两倍处的 Fibonacci 数，而后者不超过下标处的 Fibonacci 数。这相对下标两倍减一处的 Fibonacci 数（它等于下标处与下标减一处两个 Fibonacci 数的平方和）呈指数级小。再由 Binet 公式得到渐近式与比值极限。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 52–65, 35–40",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang. The conjecture is Gary W. Adamson's (OEIS A130095, 2007); the divisor-sum formula is Peter Bala's (2015); the method extends Wolfdieter Lang's odd-Fibonacci ratio computation (OEIS A001519, 2020).",
+        "revision": "d7a249e2db83b76d91ed95d394f497149b46f23d",
+        "sha256": "051a9bf59aef62df6228866640fe07a2f35686a0e59b709a3d8626f6ed6520a9"
+      },
+      "state": "preparing",
+      "target_digest": "017dc2dbb177e01f1aba2b181bda1c11d61cdac55c6913229d6bd32af19e3629"
+    }
+  }
 }

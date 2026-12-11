@@ -130,8 +130,11 @@ theorem a130095_equiv :
     intro h
     apply hFne
     rw [hF, h, zero_div]
-  rw [hF, div_pow]
-  field_simp <;> ring
+  rw [hF, div_pow Real.goldenConj Real.goldenRatio (2 * n - 1)]
+  generalize Real.goldenRatio ^ (2 * n - 1) = A at hφ hdiff ⊢
+  generalize Real.goldenConj ^ (2 * n - 1) = B at hdiff ⊢
+  generalize Real.sqrt 5 = s at h5 ⊢
+  field_simp
 
 theorem a130095_ratio_limit :
     Tendsto (fun n : ℕ => (a130095 n : ℝ) / (a130095 (n - 1) : ℝ)) atTop
